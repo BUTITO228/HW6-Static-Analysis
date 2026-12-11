@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+server/accounts.*
+*.zip
+*.7z
+*.rar
+*.tar.gz
