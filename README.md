@@ -22,10 +22,11 @@ java -version
 - [Исходный прогон](reports/before.md) снят с распакованного `Task 6.zip`. Для повторения используй `scripts/run_checks.py --root <путь-к-исходному-проекту> --output reports/before.md`.
 - [Промежуточный прогон](reports/prepared-before.md) фиксирует состояние перед этой доработкой.
 - [Итоговый локальный прогон](reports/factual.md) содержит полный вывод всех проверок.
+- [Фактический отчёт GitHub Actions](reports/github-actions-factual.md) скачан из артефакта `static-analysis-report`.
 - [Аналитический отчёт](reports/analytical.md) описывает исправления, исключения и диагностику тестов.
 
 ## GitHub Actions и сдача
 
-Workflow `Static analysis and tests` запускается на `push` и `pull_request`. Отчёт текущего запуска появляется в сводке job и в артефакте `static-analysis-report`.
+Workflow `Static analysis and tests` запускается на `push` и `pull_request`. Отчёт текущего запуска появляется в сводке job и в артефакте `static-analysis-report`. [Успешный запуск с приложенным отчётом](https://github.com/BUTITO228/HW6-Static-Analysis/actions/runs/48897856491)
 
 Адрес публичного репозитория указан в [`GitHubURL.txt`](GitHubURL.txt). В сдаваемый архив входят исходники, тесты, серверные JAR, настройки и отчёты. `.venv`, `.git`, кеши и локальная база исключены.
